@@ -2,8 +2,8 @@
 
 [![forthebadge made-with-rust](http://ForTheBadge.com/images/badges/made-with-rust.svg)](https://www.rust-lang.org/)
 
-[![Maintenance](https://img.shields.io/badge/Maintained%3F-yes-green.svg)](https://github.com/YOUR_USERNAME/spicetify-downloader/graphs/commit-activity)
-[![GitHub license](https://img.shields.io/github/license/YOUR_USERNAME/spicetify-downloader)](https://github.com/YOUR_USERNAME/spicetify-downloader/blob/main/LICENSE)
+[![Maintenance](https://img.shields.io/badge/Maintained%3F-yes-green.svg)](https://github.com/hpawl/spicetify-downloader/graphs/commit-activity)
+[![GitHub license](https://img.shields.io/github/license/hpawl/spicetify-downloader)](https://github.com/hpawl/spicetify-downloader/blob/main/LICENSE)
 [![made-with-rust](https://img.shields.io/badge/Made%20with-Rust-1f425f.svg)](https://www.rust-lang.org/)
 [![Built for Spicetify](https://img.shields.io/badge/Built%20for-Spicetify-1DB954?logo=spotify&logoColor=white)](https://spicetify.app/)
 
@@ -16,7 +16,7 @@
 
 - **Auto-discovers extensions** by scraping repos tagged `spicetify-extensions` on GitHub
 - **Fuzzy search** — filter through hundreds of extensions by name or description in real time
-- **Smart updates** — SHA-256 hash comparison means only actually-changed files get re-downloaded
+- **Smart updates** — SHA-256 hash comparison means only actually-cha`nged files get re-downloaded
 - **Concurrent downloads** — fetches up to 8 files in parallel
 - **Version tracking** — persists extension versions across updates so nothing gets silently wiped
 - **One-command uninstall** — interactive picker or pass filenames directly
@@ -43,7 +43,7 @@ I'm being upfront about it because I think that's the honest thing to do. If you
 ## Building
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/spicetify-downloader
+git clone https://github.com/hpawl/spicetify-downloader
 cd spicetify-downloader
 cargo build --release
 ```
